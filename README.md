@@ -1,0 +1,1 @@
+# Vizzionare-qr-manager-
